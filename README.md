@@ -62,3 +62,4 @@ Set one reference distance per stem before you touch anything else, and keep tha
 2CAudio Precedence is developed and published by 2CAudio. Windows is a trademark of Microsoft Corporation. Feature behavior and optimization depend on your host, version, and monitoring layout, so check the vendor documentation for the specifics of your setup.
 
 <!-- m:30e25b9481 -->
+
